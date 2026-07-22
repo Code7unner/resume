@@ -19,7 +19,11 @@ for profession in developer designer cpo; do
   source="${PROJECT_ROOT}/profiles/${profession}/resume.tex"
   output="${OUTPUT_DIR}/${profession}.pdf"
   log="$(mktemp "${TMPDIR:-/tmp}/resume-profile.XXXXXX")"
-  "${PROJECT_ROOT}/scripts/generate-resume-pdf.sh" "${source}" "${output}" >"${log}" 2>&1
+  if ! "${PROJECT_ROOT}/scripts/generate-resume-pdf.sh" "${source}" "${output}" >"${log}" 2>&1; then
+    echo "Failed to compile ${profession} profile:" >&2
+    cat "${log}" >&2
+    exit 1
+  fi
   if rg -n 'Overfull \\hbox|LaTeX Error|Undefined control sequence' "${log}"; then
     echo "LaTeX quality failure in ${profession}" >&2
     exit 1
