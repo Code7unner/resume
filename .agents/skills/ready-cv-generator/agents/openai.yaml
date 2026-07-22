@@ -1,0 +1,5 @@
+interface:
+  display_name: "Ready CV Generator"
+  short_description: "Tailor a factual resume for any profession"
+  default_prompt: "Use $ready-cv-generator to tailor my chosen profession profile for this role and produce a submission-ready PDF."
+

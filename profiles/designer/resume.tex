@@ -1,0 +1,55 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,margin=0.65in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1em}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=2pt}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\vspace{-3pt}\rule{\textwidth}{0.4pt}]
+\titlespacing*{\section}{0pt}{7pt}{3pt}
+\newcommand{\entry}[4]{\textbf{#1}\hfill #2\\\textit{#3}\hfill\textit{#4}\par}
+
+\begin{document}
+{\LARGE\bfseries Lena Ortiz}\\[4pt]
+Product Designer\\
+\href{mailto:lena.ortiz@example.test}{lena.ortiz@example.test}
+\enspace\textbullet\enspace Austin, TX
+\enspace\textbullet\enspace \href{https://example.test/lena-ortiz}{Portfolio: example.test/lena-ortiz}
+
+\section*{Professional Summary}
+Product designer with five years of experience simplifying operational software and consumer onboarding. Combines research, interaction design, and prototyping to turn complex workflows into clear interfaces. Recent work improved task completion and reduced support demand for a logistics platform.
+
+\section*{Design Skills}
+\textbf{Design:} Interaction design, information architecture, visual design, prototyping\\
+\textbf{Research:} Interviews, usability testing, journey mapping, survey design\\
+\textbf{Tools:} Figma, FigJam, Maze, Adobe Illustrator \quad
+\textbf{Systems:} Design tokens, accessibility, content design
+
+\section*{Professional Experience}
+\entry{Parcel Grove}{2021--Present}{Product Designer}{Austin, TX}
+\begin{itemize}
+  \item Redesigned the exception-handling workflow used by 1,200 dispatchers, reducing average resolution time by 27\%.
+  \item Planned and moderated 34 usability sessions across dispatch, warehouse, and support teams; findings shaped two quarterly roadmaps.
+  \item Established accessible form and navigation patterns that brought 18 core screens into WCAG 2.2 AA conformance.
+\end{itemize}
+
+\entry{Kindred Credit Union}{2019--2021}{UX Designer}{San Antonio, TX}
+\begin{itemize}
+  \item Reworked mobile account opening from nine screens to five and increased completed applications by 19\%.
+  \item Partnered with compliance and engineering to create reusable consent patterns for three financial products.
+\end{itemize}
+
+\section*{Selected Work}
+\textbf{Dispatch exception console}\\
+Led discovery, interaction design, and validation for a unified queue that replaced four disconnected tools. Portfolio case study documents constraints, rejected concepts, and measured results.
+
+\section*{Education}
+\entry{BFA, Communication Design}{2019}{Texas Plains College}{Lubbock, TX}
+\end{document}

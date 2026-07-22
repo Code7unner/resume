@@ -1,0 +1,55 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,margin=0.62in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1em}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=2pt}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\vspace{-3pt}\rule{\textwidth}{0.4pt}]
+\titlespacing*{\section}{0pt}{7pt}{3pt}
+\newcommand{\entry}[4]{\textbf{#1}\hfill #2\\\textit{#3}\hfill\textit{#4}\par}
+
+\begin{document}
+{\LARGE\bfseries Avery Morgan}\\[4pt]
+Backend Software Engineer\\
+\href{mailto:avery.morgan@example.test}{avery.morgan@example.test}
+\enspace\textbullet\enspace Portland, OR
+\enspace\textbullet\enspace \href{https://example.test/avery-morgan}{example.test/avery-morgan}
+
+\section*{Professional Summary}
+Backend engineer with six years of experience building reliable data and commerce services. Shipped event-driven systems processing millions of daily records, improved API latency, and helped teams adopt safer delivery practices. Strong in Python, Go, PostgreSQL, and cloud-native operations.
+
+\section*{Technical Skills}
+\textbf{Languages:} Python, Go, SQL, TypeScript \quad
+\textbf{Data:} PostgreSQL, Redis, Kafka\\
+\textbf{Platforms:} Docker, Kubernetes, AWS, Terraform, GitHub Actions \quad
+\textbf{Practices:} API design, observability, testing
+
+\section*{Professional Experience}
+\entry{Northwind Analytics}{2022--Present}{Senior Backend Engineer}{Portland, OR}
+\begin{itemize}
+  \item Rebuilt the ingestion pipeline around Kafka and idempotent consumers, raising sustained throughput from 4 million to 11 million records per day.
+  \item Cut the p95 latency of customer reporting endpoints from 1.8 seconds to 620 milliseconds through query redesign, caching, and targeted indexes.
+  \item Introduced deployment checks and service-level dashboards that reduced failed releases by 38\% over two quarters.
+\end{itemize}
+
+\entry{Juniper Market}{2019--2022}{Software Engineer}{Remote}
+\begin{itemize}
+  \item Built Go services for inventory reservations across 40 retail locations and eliminated overselling during peak campaigns.
+  \item Created contract tests for six internal APIs, shortening integration testing from two days to under four hours.
+\end{itemize}
+
+\section*{Projects}
+\textbf{QueueScope} | Go, OpenTelemetry, PostgreSQL\\
+Built a local diagnostic tool that reconstructs message retries and dead-letter paths from trace data; adopted by three engineering teams.
+
+\section*{Education}
+\entry{BSc, Computer Science}{2019}{Cascadia State University}{Tacoma, WA}
+\end{document}
